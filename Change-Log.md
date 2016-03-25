@@ -1,5 +1,7 @@
 # Change Log
 
+##Version 0.3 - Full Database Relations Setup - 03/23/16
+
 ##Version 0.2 - User Authentication Set Up - 03/7/16
 
 https://github.com/samkreter/SWE-project/commit/d1434b4150501d13c7a25235833211adc7d93584
